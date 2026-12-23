@@ -8,7 +8,8 @@
   ],
   "scripts": {
     "eslint": "eslint-git-changes --jsx",
-    "setup": "npm install -g grunt-cli",
+    "setup": "npm install -g grunt-cli@1.5.0 --ignore-scripts",
+    "install-phantomjs": "node node_modules/phantomjs-prebuilt/install.js",
     "specs": "yarn run eslint; karma start --single-run",
     "specs_without_eslint": "karma start --single-run",
     "dev": "yarn run eslint; karma start",
