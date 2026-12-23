@@ -281,8 +281,11 @@ To develop a Backdraft plugin or modify Backdraft, the following setup needs to 
   ```
   cd backdraft
   yarn run setup
-  yarn install
+  yarn install --frozen-lockfile
+  yarn run install-phantomjs
   ```
+
+  Dependency install scripts are turned off in `.yarnrc`, so `yarn run install-phantomjs` downloads the PhantomJS binary that the specs run in.
 
 ### Testing
 
